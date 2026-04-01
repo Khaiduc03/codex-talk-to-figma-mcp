@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "TalkToFigma": {
+      "command": "node",
+      "args": [
+        "/Users/khaimai/workspacing/hongthai/shine_project/codex-talk-to-figma-mcp/dist/server.js"
+      ]
+    }
+  }
+}
